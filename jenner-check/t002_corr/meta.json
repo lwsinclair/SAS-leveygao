@@ -1,0 +1,8 @@
+{
+  "bundle": "t002_corr",
+  "source_file": "#Dev_scorecard/Examples/ex_04_03.sas",
+  "source_blob_sha": "a24a0d893a2100e5a65017efaaf1be81060098ab",
+  "source_commit": "dfce48871ab08e31c30b846eb0900e8481f6bf82",
+  "tier": "real_data",
+  "notes": "Example 4.3: Pearson correlation matrix for Income/Value1/Value2 using PROC CORR. Self-contained with DATALINES; no edits required."
+}

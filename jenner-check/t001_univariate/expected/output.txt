@@ -1,0 +1,40 @@
+                                                The UNIVARIATE Procedure
+                                                      Variable:  x
+
+                                                        Moments
+
+                            N                          32    Sum Weights                 32
+                            Mean                 2.236875    Sum Observations         71.58
+                            Std Deviation      1.08090296    Variance            1.16835121
+                            Skewness           0.15329757    Kurtosis            -0.9606584
+                            Uncorrected SS       196.3344    Corrected SS        36.2188875
+                            Coeff Variation      48.32201    Std Error Mean      0.19107845
+
+
+                                               Basic Statistical Measures
+ 
+                                     Location                    Variability
+
+                                 Mean      2.23688     Std Deviation            1.08090
+                                 Median    2.22000     Variance                 1.16835
+                                 Mode      2.23000     Range                    3.60000
+                                                       Interquartile Range      1.66500
+
+
+                                              Tests for Location: Mu0=2.2
+ 
+                                    Test           -Statistic-    -----p Value------
+
+                                    Student's t    t  0.192984    Pr > |t|    0.8482
+                                    Sign           M         1    Pr >= |M|   0.8597
+                                    Signed Rank    S         8    Pr >= |S|   0.8839
+
+
+                                               Location Counts: Mu0=2.20
+ 
+                                               Count                Value
+
+                                               Num Obs > Mu0           17
+                                               Num Obs ^= Mu0          32
+                                               Num Obs < Mu0           15
+

@@ -1,0 +1,45 @@
+                                     
+---------------------------  --------
+Number of Observations Read       100
+Number of Observations Used       100
+
+            Response Profile            
+   Probability modeled is Status='1'    
+
+Ordered Value  Status    Total Frequency
+-------------  --------  ---------------
+            1  0                      63
+            2  1                      37
+
+                                             
+---------------------------------------------
+Convergence criterion (GCONV=1E-8) satisfied.
+
+The LOGISTIC Procedure
+Response Variable: Status
+
+Criterion     Value
+---------  --------
+AIC         138.302
+-2 Log L    128.302
+SC          151.328
+
+             Analysis of Maximum Likelihood Estimates             
+
+Parameter    Estimate  Standard Error  Wald Chi-Square  Pr > ChiSq
+-----------  --------  --------------  ---------------  ----------
+Intercept      1.5153          1.1998           1.5950      0.2066
+CustAge       -0.0284          0.0327           0.7526      0.3857
+TmAtAddress   -0.0087          0.0085           1.0535      0.3047
+CustIncome    -0.0000          0.0000           0.0176      0.8946
+TmWBank       -0.0082          0.0097           0.7194      0.3963
+
+                      Odds Ratio Estimates                       
+
+Effect       Point Estimate  95% Wald CL Lower  95% Wald CL Upper
+-----------  --------------  -----------------  -----------------
+CustAge               0.972              0.912              1.036
+TmAtAddress           0.991              0.975              1.008
+CustIncome            1.000              1.000              1.000
+TmWBank               0.992              0.973              1.011
+

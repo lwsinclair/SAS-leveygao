@@ -1,0 +1,129 @@
+                                                   The FREQ Procedure
+
+                                        Cumulative    Cumulative
+ResStatus     Frequency    Percent     Frequency      Percent
+-------------------------------------------------------------------
+Home Owner           45     45.00           45        45.00
+Other                20     20.00           65        65.00
+Tenant               35     35.00          100       100.00
+
+                                       Cumulative    Cumulative
+EmpStatus    Frequency    Percent     Frequency      Percent
+------------------------------------------------------------------
+Employed            48     48.00           48        48.00
+Unknown             52     52.00          100       100.00
+                                                The UNIVARIATE Procedure
+                                                   Variable:  CustAge
+
+                                                        Moments
+
+N                                100    Sum Weights                      100
+Mean                       45.240000    Sum Observations         4524.000000
+Std Deviation               9.709019    Variance                   94.265051
+Skewness                    0.157503    Kurtosis                    0.034787
+Uncorrected SS         213998.000000    Corrected SS             9332.240000
+Coeff Variation            21.461138    Std Error Mean              0.970902
+
+         Basic Statistical Measures          
+
+Location             Variability             
+--------  ---------  -------------  ---------
+Mean      45.240000  Std Deviation   9.709019
+Median    45.000000  Variance       94.265051
+Mode      37.000000  Range          49.000000
+
+Quantiles (Definition 5)
+
+Quantile     Estimate
+----------  ---------
+0% Min      23.000000
+1%          23.500000
+5%          32.000000
+10%         33.000000
+25% Q1      37.000000
+50% Median  45.000000
+75% Q3      51.500000
+90%         57.000000
+95%         61.500000
+99%         70.000000
+100% Max    72.000000
+
+          Extreme Observations          
+
+Lowest               Highest            
+--------  ---------  --------  ---------
+Value     23.000000  Value     62.000000
+Value     24.000000  Value     65.000000
+Value     24.000000  Value     65.000000
+Value     26.000000  Value     68.000000
+Value     32.000000  Value     72.000000
+
+
+
+
+         Tests for Location          
+
+Test                Statistic   p Value
+------------------  ---------  --------
+Student's t         46.595850585         0
+Sign                       50         0
+Signed Rank              5050         0
+
+
+                                                The UNIVARIATE Procedure
+                                                  Variable:  AMBalance
+
+                                                        Moments
+
+N                                100    Sum Weights                      100
+Mean                      765.393200    Sum Observations        76539.320000
+Std Deviation             594.883242    Variance               353886.071165
+Skewness                    1.283833    Kurtosis                    2.041657
+Uncorrected SS        93617396.106000    Corrected SS          35034721.045376
+Coeff Variation            77.722567    Std Error Mean             59.488324
+
+            Basic Statistical Measures            
+
+Location              Variability                 
+--------  ----------  -------------  -------------
+Mean      765.393200  Std Deviation     594.883242
+Median    628.065000  Variance       353886.071165
+Mode        8.500000  Range            3032.700000
+
+Quantiles (Definition 5)
+
+Quantile       Estimate
+----------  -----------
+0% Min         8.500000
+1%            17.745000
+5%            56.320000
+10%          108.605000
+25% Q1       341.530000
+50% Median   628.065000
+75% Q3      1088.570000
+90%         1496.175000
+95%         1953.835000
+99%         2815.315000
+100% Max    3041.200000
+
+           Extreme Observations           
+
+Lowest               Highest              
+--------  ---------  --------  -----------
+Value      8.500000  Value     2101.370000
+Value     26.990000  Value     2150.450000
+Value     47.980000  Value     2326.340000
+Value     48.680000  Value     2589.430000
+Value     54.240000  Value     3041.200000
+
+
+
+
+         Tests for Location          
+
+Test                Statistic   p Value
+------------------  ---------  --------
+Student's t         12.866276043         0
+Sign                       50         0
+Signed Rank              5050         0
+

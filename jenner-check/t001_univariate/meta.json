@@ -1,0 +1,8 @@
+{
+  "bundle": "t001_univariate",
+  "source_file": "#Dev_scorecard/Examples/ex_03_01.sas",
+  "source_blob_sha": "b225e5221d4ab8b87f8ab3da66e616994afc1d3d",
+  "source_commit": "dfce48871ab08e31c30b846eb0900e8481f6bf82",
+  "tier": "real_data",
+  "notes": "Example 3.1 from the scorecard book: PROC UNIVARIATE analysis of variable x with MU0=2.2 and LOCCOUNT option. Fully self-contained with DATALINES; no edits required."
+}

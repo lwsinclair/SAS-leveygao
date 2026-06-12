@@ -1,0 +1,18 @@
+                    The CORR Procedure
+                   3 Variables:    Income   Value1   Value2
+                    Simple Statistics
+Variable         N      Mean   Std Dev       Sum   Minimum   Maximum
+--------  --------  --------  --------  --------  --------  --------
+Income          20   52.15000   26.77248  1043.00000   20.00000   99.00000
+Value1          20  298.55000  144.43774  5971.00000  120.00000  613.00000
+Value2          20  333.85000  185.89280  6677.00000  120.00000  759.00000
+   Pearson Correlation Coefficients, N = 20
+          Prob > |r| under H0: Rho=0
+              Income    Value1    Value2
+--------  --------  --------  --------
+Income     1.00000   0.90897   0.75133
+              .       <.0001    0.0001
+Value1     0.90897   1.00000   0.72407
+            <.0001      .       0.0003
+Value2     0.75133   0.72407   1.00000
+            0.0001    0.0003      .

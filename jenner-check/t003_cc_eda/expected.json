@@ -1,0 +1,20 @@
+{
+  "_captured_at": "2026-06-12T00:15:22Z",
+  "_captured_run_id": "r_019eb92e928376c38f9d77fda16e0a4c",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Option OBS changed to 100.",
+    "NOTE: DATA CreditCard",
+    "NOTE: Processing inline DATALINES (400 lines)",
+    "NOTE: Read 1200 rows from DATALINES."
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

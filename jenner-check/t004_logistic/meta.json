@@ -1,0 +1,8 @@
+{
+  "bundle": "t004_logistic",
+  "source_file": "#Dev_scorecard/Examples/ex_07_01_and_02.sas",
+  "source_blob_sha": "ea8d58885b72e00569cd9a549aa45bb7b889812f",
+  "source_commit": "dfce48871ab08e31c30b846eb0900e8481f6bf82",
+  "tier": "real_data",
+  "notes": "Example 7.1/7.2: PROC LOGISTIC credit default model on the 1200-row CreditCard dataset. Adapted by inlining CC_Dataset.sas to remove the Windows %include path."
+}

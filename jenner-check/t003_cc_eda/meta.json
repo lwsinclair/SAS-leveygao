@@ -1,0 +1,8 @@
+{
+  "bundle": "t003_cc_eda",
+  "source_file": "#Dev_scorecard/Examples/ex_06_01.sas",
+  "source_blob_sha": "1420321eb43368bfa82862051312ff420256e3df",
+  "source_commit": "dfce48871ab08e31c30b846eb0900e8481f6bf82",
+  "tier": "real_data",
+  "notes": "Example 6.1: EDA on the 1200-row CreditCard dataset using PROC FREQ (ResStatus, EmpStatus) and PROC UNIVARIATE (CustAge, AMBalance). Adapted by inlining CC_Dataset.sas to remove the Windows %include path."
+}

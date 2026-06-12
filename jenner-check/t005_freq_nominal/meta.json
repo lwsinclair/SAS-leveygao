@@ -1,0 +1,8 @@
+{
+  "bundle": "t005_freq_nominal",
+  "source_file": "#Dev_scorecard/Examples/ex_03_04.sas",
+  "source_blob_sha": "052bad2cada64b435e10508a148f9e89cf5219d0",
+  "source_commit": "dfce48871ab08e31c30b846eb0900e8481f6bf82",
+  "tier": "real_data",
+  "notes": "Example 3.4: PROC FREQ frequency table for a nominal string variable X with 6 categories. Fully self-contained with DATALINES; no edits required."
+}
